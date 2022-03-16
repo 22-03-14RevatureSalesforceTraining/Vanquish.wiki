@@ -3,7 +3,7 @@ Welcome to the Vanquish Victorious wiki!
 Daily Stand-Up - 3/16/2022
 
 # Alberto Vergara 
-Yesterday: Started Git and Github basics badge /n
+Yesterday: Started Git and Github basics badge <br>
 Today: Finish Git and Github basics badge, Quiz, and Flexbox Froggy
 Roadblocks: None
 
