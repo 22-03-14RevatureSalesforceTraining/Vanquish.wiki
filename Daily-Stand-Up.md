@@ -4,35 +4,35 @@ Daily Stand-Up - 3/16/2022
 
 # Alberto Vergara 
 Yesterday: Started Git and Github basics badge <br>
-Today: Finish Git and Github basics badge, Quiz, and Flexbox Froggy
-Roadblocks: None
+Today: Finish Git and Github basics badge, Quiz, and Flexbox Froggy <br>
+Roadblocks: None <br>
 
 # Jacob Blockey
-Yesterday: Flexbox Froggy, CSS Properties
-Today: Quiz, Git and Github basics badge
-Roadblocks: None
+Yesterday: Flexbox Froggy, CSS Properties <br>
+Today: Quiz, Git and Github basics badge <br>
+Roadblocks: None  <br>
 
 # Theodore Moore
-Yesterday: Flexbox Froggy, CSS Properties
-Today: Quiz, Git and Github basics badge
-Roadblocks: None
+Yesterday: Flexbox Froggy, CSS Properties<br>
+Today: Quiz, Git and Github basics badge<br>
+Roadblocks: None<br>
 
 # Babul Nokrek
-Yesterday: Started Git and Github basics badge, and Flexbox Froggy. Finished CSS Properties
-Today: Quiz, Finish Git and Github basics, and Flexbox Froggy
-Roadblocks: None
+Yesterday: Started Git and Github basics badge, and Flexbox Froggy. Finished CSS Properties<br>
+Today: Quiz, Finish Git and Github basics, and Flexbox Froggy<br>
+Roadblocks: None<br>
 
 # Dalton Faber
-Yesterday: Quiz, Git and Github basics badge, CSS Properties, Flexbox Froggy
-Today: 
-Roadblocks: None
+Yesterday: Quiz, Git and Github basics badge, CSS Properties, Flexbox Froggy<br>
+Today: <br>
+Roadblocks: None<br>
 
 # Serena Dale
-Yesterday: Flexbox Froggy, Revature Pro quiz. 
-Today: Git and Github Basics Badge.
-Roadblocks: None
+Yesterday: Flexbox Froggy, Revature Pro quiz. <br>
+Today: Git and Github Basics Badge.<br>
+Roadblocks: None<br>
 
 # Andrew Bocek
-Yesterday: Flexbox Froggy. Finished CSS Properties
-Today: Quiz, Finish Git and Github basics
-Roadblocks: None
+Yesterday: Flexbox Froggy. Finished CSS Properties<br>
+Today: Quiz, Finish Git and Github basics<br>
+Roadblocks: None<br>
