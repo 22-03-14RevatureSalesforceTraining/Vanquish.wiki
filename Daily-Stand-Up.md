@@ -1,4 +1,4 @@
-Welcome to the Vanquish Victorious wiki!
+# Welcome to the Vanquish Victorious Daily Standup!
 
 ### Daily Stand-Up - 3/16/2022
 
