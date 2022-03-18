@@ -74,3 +74,40 @@ Roadblocks: None<br>
 Yesterday: Quiz, started Git and Github basics badge <br>
 Today: Finish Git and Github basics badge <br>
 Roadblocks: Headache and pain in ear. Medical visit <br>
+
+### Daily Stand-Up - 3/18/2022
+
+# Alberto Vergara 
+Yesterday: Finished wireframe <br>
+Today: Working on Project 0 <br>
+Roadblocks: None <br>
+
+# Jacob Blockey
+Yesterday: Created branch for Project 0, researched Aria, Started HTML for project 0 <br>
+Today: Started Project 0, the HTML portion<br>
+Roadblocks: None <br>
+
+# Theodore Moore
+Yesterday: Started HTML for project 0, finished wireframe <br>
+Today: Continue working on Project 0 <br>
+Roadblocks: None <br>
+
+# Babul Nokrek
+Yesterday: Wireframe, and flexbox froggy, revised HTML CSS JS<br>
+Today: Project 0, HTML Structures<br>
+Roadblocks: Error pushing onto Git<br>
+
+# Dalton Faber
+Yesterday: Wireframe <br>
+Today: Project 0 <br>
+Roadblocks: None <br>
+
+# Serena Daley
+Yesterday: Git/Github basics badge <br>
+Today: work on project 0 <br>
+Roadblocks: Error when using Git on Mac. Support for password.<br>
+
+# Andrew Bocek
+Yesterday: Finished Wireframe and Git/Github badge <br>
+Today: Work on Project 0 <br>
+Roadblocks: Ear Pain, Headache. Doctor visit <br>
