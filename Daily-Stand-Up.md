@@ -27,7 +27,7 @@ Yesterday: Quiz, Git and Github basics badge, CSS Properties, Flexbox Froggy<br>
 Today: <br>
 Roadblocks: None<br>
 
-# Serena Dale
+# Serena Daley
 Yesterday: Flexbox Froggy, Revature Pro quiz. <br>
 Today: Git and Github Basics Badge.<br>
 Roadblocks: None<br>
@@ -65,7 +65,7 @@ Yesterday: Finished Project 0 kanban<br>
 Today: Work on wireframe<br>
 Roadblocks: None<br>
 
-# Serena Dale
+# Serena Daley
 Yesterday: <br>
 Today: Finish Github and Git basics Badge<br>
 Roadblocks: None<br>
