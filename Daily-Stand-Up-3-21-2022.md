@@ -16,9 +16,9 @@ Today: Take quizzes <br>
 Roadblocks: None <br>
 
 # Babul Nokrek
-Yesterday: <br>
-Today: <br>
-Roadblocks: <br>
+Yesterday: Completed git/github badge, started working on project 0, HTML and CSS portions<br>
+Today: Finish project 0 <br>
+Roadblocks: Problem with image in folder. <br>
 
 # Dalton Faber
 Yesterday: Started project 0 <br>
