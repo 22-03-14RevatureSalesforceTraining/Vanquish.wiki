@@ -51,7 +51,7 @@ Roadblocks: <br>
 # Babul Nokrek
 Yesterday: Worked on API, Prepared for presentation <br>
 Today: Continue working on API, Present Project 0 <br>
-Roadblocks: More time to work on API<br>
+Roadblocks: More time to work on API, resolve Git issue on his branch.<br>
 
 # Dalton Faber
 Yesterday: Prepared for presentation <br>
