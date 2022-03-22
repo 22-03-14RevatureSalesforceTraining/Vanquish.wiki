@@ -30,10 +30,6 @@ Yesterday: Started Project 0<br>
 Today: Finish project 0, and quizzes<br>
 Roadblocks: None<br>
 
-# Andrew Bocek
-Yesterday: <br>
-Today: <br>
-Roadblocks: <br>
 
 ### Daily Stand-Up - 3/22/2022
 
