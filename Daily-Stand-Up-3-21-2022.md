@@ -62,3 +62,37 @@ Roadblocks: <br>
 Yesterday: Prepared for presentation<br>
 Today: Present Project 0<br>
 Roadblocks: Git not allowing upload <br>
+
+
+### Daily Stand-Up - 3/23/2022
+
+# Alberto Vergara 
+Yesterday: Admin Beginner Badge <br>
+Today: Service Cloud badge, Managing Support Cases Badge <br>
+Roadblocks: None<br>
+
+# Jacob Blockey
+Yesterday: Finished Trailhead badges<br>
+Today: Perform assigned tasks<br>
+Roadblocks: None<br>
+
+# Theodore Moore
+Yesterday: Finished badges <br>
+Today: Performed assigned tasks <br>
+Roadblocks: None<br>
+
+# Babul Nokrek
+Yesterday: Revisisted Git and Github; Went over glossary; Started badges <br>
+Today:  Finish badges today<br>
+Roadblocks: None<br>
+
+# Dalton Faber
+Yesterday: Admin Beginner Badge<br>
+Today: Finish Service Badge, and Managing support cases badge<br>
+Roadblocks: None<br>
+
+# Serena Daley
+Yesterday: Admin Beginner Badge<br>
+Today: Finish Service Badge, and Management badge<br>
+Roadblocks: None<br>
+
