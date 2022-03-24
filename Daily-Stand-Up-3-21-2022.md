@@ -96,3 +96,34 @@ Yesterday: Admin Beginner Badge<br>
 Today: Finish Service Badge, and Management badge<br>
 Roadblocks: None<br>
 
+### Daily Stand-Up - 3/24/2022
+
+# Alberto Vergara 
+Yesterday: Salesforce Admin Badge, and Lightning Experience badge <br>
+Today: Data Modeling Badge <br>
+Roadblocks: None<br>
+
+# Jacob Blockey
+Yesterday: Data Modeling badge<br>
+Today: Study Salesforce<br>
+Roadblocks: None<br>
+
+# Theodore Moore
+Yesterday: Data Modeling badge<br>
+Today: Study Salesforce<br>
+Roadblocks: None<br>
+
+# Babul Nokrek
+Yesterday: Completed Salesforce Admin badge<br>
+Today: Complete Data Modeling Badge, Lightning Experience Badge<br>
+Roadblocks: None<br>
+
+# Dalton Faber
+Yesterday: Started badges (all 3)<br>
+Today: Finish up badge assignments<br>
+Roadblocks: None<br>
+
+# Serena Daley
+Yesterday: Salesforce Admin, Data Modeling<br>
+Today: Lightning Experience Badge<br>
+Roadblocks: Lead Creation on wrong batch, Master-Relationship already assigned, cant create another one.<br>
