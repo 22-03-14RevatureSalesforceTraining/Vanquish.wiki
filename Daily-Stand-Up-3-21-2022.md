@@ -127,3 +127,35 @@ Roadblocks: None<br>
 Yesterday: Salesforce Admin, Data Modeling<br>
 Today: Lightning Experience Badge<br>
 Roadblocks: Lead Creation on wrong batch, Master-Relationship already assigned, cant create another one.<br>
+
+### Daily Stand-Up - 3/25/2022
+
+# Alberto Vergara 
+Yesterday: Finished data modeling badge; Started Security Specialist Superbadge pre-requisite badges<br>
+Today:  Finish Security Specialist pre-requisite badges<br>
+Roadblocks: None<br>
+
+# Jacob Blockey
+Yesterday: Superbadge pre-requisite badges done<br>
+Today: Leads and Opportunities badge<br>
+Roadblocks: None<br>
+
+# Theodore Moore
+Yesterday: Data Security Badge, researched vLookUp and REGEX expressions<br>
+Today: Anything Peter may assign<br>
+Roadblocks: None<br>
+
+# Babul Nokrek
+Yesterday: Started Data Modeling badge<br>
+Today: Finish Data Modeling badge<br>
+Roadblocks: None<br>
+
+# Dalton Faber
+Yesterday: Finished Salesforce Admin badge, Lightning Experience Badge, and Data Modeling Badge<br>
+Today: Finish Security Specialist Superbadge Pre-requisites<br>
+Roadblocks: None<br>
+
+# Serena Daley
+Yesterday: Finished Lightning experience badge; Started Special Security<br>
+Today: Finish pre-requisite badges<br>
+Roadblocks: None<br>
