@@ -30,7 +30,7 @@ Yesterday: Working on Pre-requisite badges, studying for QC<br>
 Today: Finish pre-requisite badges<br>
 Roadblocks: None<br>
 
-### Daily Stand-Up - 3/28/2022
+### Daily Stand-Up - 3/29/2022
 
 # Alberto Vergara 
 Yesterday: Finished Security Quiz<br>
