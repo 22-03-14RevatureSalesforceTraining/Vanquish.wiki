@@ -61,3 +61,35 @@ Roadblocks: None<br>
 Yesterday: Finished 2 out of the 3 security badges<br>
 Today: Finish quizzes<br>
 Roadblocks: None<br>
+
+### Daily Stand-Up - 3/30/2022
+
+# Alberto Vergara 
+Yesterday: Finished ERD and Badges<br>
+Today:  Work on Project 1<br>
+Roadblocks: None<br>
+
+# Jacob Blockey
+Yesterday: Finished ERD<br>
+Today: Work on Project 1<br>
+Roadblocks: None<br>
+
+# Theodore Moore
+Yesterday: Finished ERD and Badges<br>
+Today: Work on Project 1<br>
+Roadblocks: Has to attend a memorial service<br>
+
+# Babul Nokrek
+Yesterday: Completed ERD<br>
+Today: Start Project 1<br>
+Roadblocks: None<br>
+
+# Dalton Faber
+Yesterday: Finished ERD and Flow Builder Badge<br>
+Today: Finish Lightning Knowledge Badge<br>
+Roadblocks: None<br>
+
+# Serena Daley
+Yesterday: Finished ERD<br>
+Today: Finish Flow badge<br>
+Roadblocks: None<br>
