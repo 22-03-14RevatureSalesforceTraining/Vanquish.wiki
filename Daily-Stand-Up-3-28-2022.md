@@ -93,3 +93,35 @@ Roadblocks: None<br>
 Yesterday: Finished ERD<br>
 Today: Finish Flow badge<br>
 Roadblocks: None<br>
+
+### Daily Stand-Up - 3/31/2022
+
+# Alberto Vergara 
+Yesterday: Worked on P1, Finished Lightning Knowledge badge<br>
+Today:  Work on Project 1<br>
+Roadblocks: None<br>
+
+# Jacob Blockey
+Yesterday: Worked on P1, Finished Lightning Knowledge badge<br>
+Today: Work on Project 1<br>
+Roadblocks: None<br>
+
+# Theodore Moore
+Yesterday: Worked on P1, Finished Lightning Knowledge badge<br>
+Today: Work on Project 1<br>
+Roadblocks: Has to attend a memorial service<br>
+
+# Babul Nokrek
+Yesterday: <br>
+Today: <br>
+Roadblocks: None<br>
+
+# Dalton Faber
+Yesterday: Worked on P1, Finished Lightning Knowledge badge<br>
+Today: Work on P1<br>
+Roadblocks: None<br>
+
+# Serena Daley
+Yesterday: Worked on P1, Finished Lightning Knowledge badge<br>
+Today: Work on P1<br>
+Roadblocks: None<br>
