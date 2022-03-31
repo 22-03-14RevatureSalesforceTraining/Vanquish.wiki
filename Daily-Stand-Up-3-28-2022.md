@@ -112,8 +112,8 @@ Today: Work on Project 1<br>
 Roadblocks: Has to attend a memorial service<br>
 
 # Babul Nokrek
-Yesterday: <br>
-Today: <br>
+Yesterday: Working on ERD, <br>
+Today: Finish ERD, Work on Scrumban board, Finish Flow Badge<br>
 Roadblocks: None<br>
 
 # Dalton Faber
