@@ -122,6 +122,6 @@ Today: Work on P1<br>
 Roadblocks: None<br>
 
 # Serena Daley
-Yesterday: Worked on P1, Finished Lightning Knowledge badge<br>
-Today: Work on P1<br>
+Yesterday: Worked on P1, Finished Security Badge<br>
+Today: Work on P1, and Lightning Knowledge Badge<br>
 Roadblocks: None<br>
