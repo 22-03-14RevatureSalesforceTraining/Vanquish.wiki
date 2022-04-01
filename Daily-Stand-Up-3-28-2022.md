@@ -109,7 +109,7 @@ Roadblocks: None<br>
 # Theodore Moore
 Yesterday: Worked on P1, Finished Lightning Knowledge badge<br>
 Today: Work on Project 1<br>
-Roadblocks: Has to attend a memorial service<br>
+Roadblocks: None<br>
 
 # Babul Nokrek
 Yesterday: Working on ERD, <br>
@@ -124,4 +124,36 @@ Roadblocks: None<br>
 # Serena Daley
 Yesterday: Worked on P1, Finished Security Badge<br>
 Today: Work on P1, and Lightning Knowledge Badge<br>
+Roadblocks: None<br>
+
+### Daily Stand-Up - 4/01/2022
+
+# Alberto Vergara 
+Yesterday: Worked on P1<br>
+Today: Keep working on P1<br>
+Roadblocks: None<br>
+
+# Jacob Blockey
+Yesterday: Finished Reports and Dashboards Badge<br>
+Today: Work on Project 1<br>
+Roadblocks: None<br>
+
+# Theodore Moore
+Yesterday: Worked on P1, Started Reports and Dashboard badge<br>
+Today: Work on Project 1, Finish Badge<br>
+Roadblocks: None<br>
+
+# Babul Nokrek
+Yesterday: Finished ERD, Started P1<br>
+Today: Work on UI for P1<br>
+Roadblocks: None<br>
+
+# Dalton Faber
+Yesterday: Started P1, and Dashboard Badge<br>
+Today: Work on P1, Finish Badge<br>
+Roadblocks: None<br>
+
+# Serena Daley
+Yesterday: Worked on P1, Worked on Flow badge<br>
+Today: Work on kanban board, finish P1<br>
 Roadblocks: None<br>
