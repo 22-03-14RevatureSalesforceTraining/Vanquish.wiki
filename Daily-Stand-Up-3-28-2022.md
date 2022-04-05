@@ -189,3 +189,35 @@ Roadblocks: Internet Connection Lost<br>
 Yesterday: Finished Flow badge, Working on P1<br>
 Today: Finish P1, Scheduled Admin exam<br>
 Roadblocks: None<br>
+
+### Daily Stand-Up - 4/02/2022
+
+# Alberto Vergara 
+Yesterday: Worked on P1<br>
+Today: Finish P1, and Presentation<br>
+Roadblocks: None<br>
+
+# Jacob Blockey
+Yesterday: Worked on P1<br>
+Today: Finish P1, and Presentation<br>
+Roadblocks: None<br>
+
+# Theodore Moore
+Yesterday: Worked on P1<br>
+Today: Finish P1, and Presentation<br>
+Roadblocks: None<br>
+
+# Babul Nokrek
+Yesterday: <br>
+Today: <br>
+Roadblocks: <br>
+
+# Dalton Faber
+Yesterday: Worked on P1<br>
+Today: Finish P1, and Presentation<br>
+Roadblocks: None<br>
+
+# Serena Daley
+Yesterday: Worked on P1<br>
+Today: Finish P1, and Presentation <br>
+Roadblocks: None <br>
