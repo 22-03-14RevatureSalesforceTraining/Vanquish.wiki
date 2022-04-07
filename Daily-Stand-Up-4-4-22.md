@@ -93,3 +93,35 @@ Roadblocks: None<br>
 Yesterday: Finished P1<br>
 Today: Presentation<br>
 Roadblocks: None<br>
+
+### Daily Stand-Up - 4/07/2022
+
+# Alberto Vergara 
+Yesterday: Presented P1, Created Presentation for Workflows<br>
+Today: Presentation for Workflows, Study for Admin Certification<br>
+Roadblocks: None<br>
+
+# Jacob Blockey
+Yesterday: Presented P1, Created Presentation for Workflows<br>
+Today: Presentation for Workflows, Study for Admin Certification<br>
+Roadblocks: None<br>
+
+# Theodore Moore
+Yesterday: Presented P1, Created Presentation for Workflows<br>
+Today: Presentation for Workflows, Study for Admin Certification<br>
+Roadblocks: None<br>
+
+# Babul Nokrek
+Yesterday: <br>
+Today: <br>
+Roadblocks: <br>
+
+# Dalton Faber
+Yesterday: Presented P1, Created Presentation for Workflows<br>
+Today: Presentation for Workflows, Study for Admin Certification<br>
+Roadblocks: None<br>
+
+# Serena Daley
+Yesterday: Presented P1, Created Presentation for Workflows<br>
+Today: Presentation for Workflows, Study for Admin Certification<br>
+Roadblocks: None<br>
