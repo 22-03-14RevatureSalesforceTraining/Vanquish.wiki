@@ -1,4 +1,4 @@
-### Daily Stand-Up - 4/08/2022
+### Daily Stand-Up - 4/11/2022
 
 # Alberto Vergara 
 Yesterday: Study for Admin Certification, Take Cert Exam<br>
@@ -17,7 +17,7 @@ Roadblocks: None<br>
 
 # Dalton Faber
 Yesterday: Study for Admin Certification, Take Cert Exam<br>
-Today: <br>
+Today: Study for Admin Certification retake<br>
 Roadblocks: None<br>
 
 # Serena Daley
