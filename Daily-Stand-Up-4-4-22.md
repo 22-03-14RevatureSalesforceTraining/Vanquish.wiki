@@ -157,30 +157,3 @@ Roadblocks: None<br>
 Yesterday: Study for Admin Certification<br>
 Today: Study for Admin Certification <br>
 Roadblocks: None<br>
-
-### Daily Stand-Up - 4/09/2022
-
-# Alberto Vergara 
-Yesterday: Study Apex<br>
-Today: Study Apex<br>
-Roadblocks: None<br>
-
-# Jacob Blockey
-Yesterday: Study Apex, Cert Exam<br>
-Today: Study Apex, Cert Exam<br>
-Roadblocks: None<br>
-
-# Theodore Moore
-Yesterday: Study Apex<br>
-Today: Study Apex<br>
-Roadblocks: None<br>
-
-# Dalton Faber
-Yesterday: Study Apex, Cert Exam<br>
-Today: Study Apex, Cert Exam<br>
-Roadblocks: None<br>
-
-# Serena Daley
-Yesterday: Study Apex, Cert Exam<br>
-Today: Study Apex, Cert Exam<br>
-Roadblocks: None<br>
