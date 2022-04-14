@@ -78,3 +78,30 @@ Roadblocks: None<br>
 Yesterday: Study Apex, Cert Exam<br>
 Today: Study Apex, Cert Exam<br>
 Roadblocks: None<br>
+
+### Daily Stand-Up - 4/14/2022
+
+# Alberto Vergara 
+Yesterday: Finished Apex and Database Badge<br>
+Today: Study Apex, work on P2<br>
+Roadblocks: None<br>
+
+# Jacob Blockey
+Yesterday: Finished Apex and Database Badge<br>
+Today: Study Apex, work on P2<br>
+Roadblocks: None<br>
+
+# Theodore Moore
+Yesterday: Finished Apex and Database Badge<br>
+Today: Study Apex, work on P2<br>
+Roadblocks: None<br>
+
+# Dalton Faber
+Yesterday: Finished Apex and Database Badge<br>
+Today: Study Apex, work on P2<br>
+Roadblocks: None<br>
+
+# Serena Daley
+Yesterday: Finished Apex and Database Badge<br>
+Today: Study Apex, work on P2<br>
+Roadblocks: None<br>
