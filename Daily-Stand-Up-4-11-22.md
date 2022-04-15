@@ -105,3 +105,30 @@ Roadblocks: None<br>
 Yesterday: Finished Apex and Database Badge<br>
 Today: Study Apex, work on P2<br>
 Roadblocks: None<br>
+
+### Daily Stand-Up - 4/15/2022
+
+# Alberto Vergara 
+Yesterday: Finished Trigger assignment, Worked on P1, Study for QC<br>
+Today: Work on P2<br>
+Roadblocks: None<br>
+
+# Jacob Blockey
+Yesterday: Finished Trigger assignment, Worked on P1, Study for QC<br>
+Today: Work on P2<br>
+Roadblocks: None<br>
+
+# Theodore Moore
+Yesterday: Finished Trigger assignment, Worked on P1, Study for QC<br>
+Today: Work on P2<br>
+Roadblocks: None<br>
+
+# Dalton Faber
+Yesterday: Finished Trigger assignment, Worked on P1, Study for QC<br>
+Today: Work on P2<br>
+Roadblocks: None<br>
+
+# Serena Daley
+Yesterday: Finished Trigger assignment, Worked on P1, Study for QC<br>
+Today: Work on P2<br>
+Roadblocks: None<br>
