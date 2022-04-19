@@ -34,7 +34,7 @@ Roadblocks: None<br>
 
 ## Jacob Blockey
 Yesterday: Studied for Admin Cert Exam<br>
-Today: Quizzes<br>
+Today: Quizzes, work on Trigger<br>
 Roadblocks: None<br>
 
 ## Theodore Moore
