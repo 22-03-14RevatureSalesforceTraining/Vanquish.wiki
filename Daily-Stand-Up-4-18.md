@@ -52,3 +52,29 @@ Yesterday: 6 Quizzes<br>
 Today: Studying, Finish Quizzes<br>
 Roadblocks: Trigger Quiz<br>
 
+# Daily Stand-Up - 4/20/2022
+
+## Alberto Vergara 
+Yesterday: Studied Visualforce Pages<br>
+Today: Work on Visualforce page<br>
+Roadblocks: Need idea for page<br>
+
+## Jacob Blockey
+Yesterday: Studied for Admin Cert Exam<br>
+Today: Visualforce page, Study for Admin Cert<br>
+Roadblocks: None<br>
+
+## Theodore Moore
+Yesterday: Worked on project 2<br>
+Today: work on project 2<br>
+Roadblocks: None<br>
+
+## Dalton Faber
+Yesterday: Quizzes<br>
+Today: Trigger for P2, Study for Admin Cert<br>
+Roadblocks: None<br>
+
+## Serena Daley
+Yesterday: Finished Admin badges, studied for admin cert<br>
+Today: Studying for Admin Cert<br>
+Roadblocks: None<br>
