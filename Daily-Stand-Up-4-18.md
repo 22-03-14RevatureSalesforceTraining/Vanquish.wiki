@@ -105,3 +105,30 @@ Roadblocks: None<br>
 Yesterday: Started on P2 trigger, studied for admin cert<br>
 Today: Studying for Admin Cert, finish P2 trigger<br>
 Roadblocks: None<br>
+
+# Daily Stand-Up - 4/22/2022
+
+## Alberto Vergara 
+Yesterday: Worked on Visualforce page<br>
+Today: Work on Visualforce page<br>
+Roadblocks: None<br>
+
+## Jacob Blockey
+Yesterday: Studied for Admin Cert Exam, Took the Admin Cert<br>
+Today: Visualforce page<br>
+Roadblocks: None<br>
+
+## Theodore Moore
+Yesterday: Worked on project 2<br>
+Today: work on project 2<br>
+Roadblocks: None<br>
+
+## Dalton Faber
+Yesterday: Studied for Admin Cert<br>
+Today: Take Admin Cert<br>
+Roadblocks: None<br>
+
+## Serena Daley
+Yesterday: Studied for admin cert<br>
+Today: Took Admin Cert<br>
+Roadblocks: None<br>
