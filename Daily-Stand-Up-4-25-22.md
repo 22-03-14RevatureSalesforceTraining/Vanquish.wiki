@@ -86,7 +86,7 @@ Yesterday: QC, Begin Aura<br>
 Today: Aura and Pokedex<br>
 Roadblocks: None<br>
 
-## Serena Daley
+## Serena Daley (is Awesome!)
 Yesterday: QC, Begin Aura<br>
 Today: Aura and Pokedex<br>
 Roadblocks: None<br>
