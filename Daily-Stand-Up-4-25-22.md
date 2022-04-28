@@ -90,3 +90,35 @@ Roadblocks: None<br>
 Yesterday: QC, Begin Aura<br>
 Today: Aura and Pokedex<br>
 Roadblocks: None<br>
+
+
+
+
+
+
+# Daily Stand-Up - 4/27/2022
+
+## Alberto Vergara 
+Yesterday: Hackathon<br>
+Today: Hackathon<br>
+Roadblocks: None<br>
+
+## Jacob Blockey
+Yesterday: Hackathon<br>
+Today: Hackathon<br>
+Roadblocks: None<br>
+
+## Theodore Moore
+Yesterday: Hackathon<br>
+Today: Hackathon<br>
+Roadblocks: None<br>
+
+## Dalton Faber
+Yesterday: Hackathon<br>
+Today: Hackathon<br>
+Roadblocks: None<br>
+
+## Serena Daley
+Yesterday: Hackathon<br>
+Today: Hackathon<br>
+Roadblocks: None<br>
